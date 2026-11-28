@@ -19735,7 +19735,28 @@
       "transliteration": "Ri-pe-ti con un so-rrì-so, sen-za pres-siò-ni.",
       "category": "Motivation",
       "generated_at": "2026-11-28T17:01:26.066201"
+    },
+    {
+      "english": "Hi! How’s it going?",
+      "italian": "Ciao! Come va?",
+      "transliteration": "Ciao! Ko-me va?",
+      "category": "Greetings",
+      "generated_at": "2026-11-28T22:33:42.580450"
+    },
+    {
+      "english": "Hey, what’s up?",
+      "italian": "Ehi, che succede?",
+      "transliteration": "Ehi, che suc-çe-de?",
+      "category": "Greetings",
+      "generated_at": "2026-11-28T22:33:42.580462"
+    },
+    {
+      "english": "Good morning, how are you?",
+      "italian": "Buongiorno, come stai?",
+      "transliteration": "Bwon-jor-no, ko-me stai?",
+      "category": "Greetings",
+      "generated_at": "2026-11-28T22:33:42.580463"
     }
   ],
-  "last_updated": "2026-11-28T17:01:26.066203"
+  "last_updated": "2026-11-28T22:33:42.580465"
 }
