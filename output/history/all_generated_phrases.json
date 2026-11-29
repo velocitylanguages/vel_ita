@@ -19777,7 +19777,28 @@
       "transliteration": "Ci ser-ve-no tre co-se, a-dés-so.",
       "category": "Numbers",
       "generated_at": "2026-11-29T07:44:52.251519"
+    },
+    {
+      "english": "I’ll grab a coffee, okay?",
+      "italian": "Vado a prendere un caffè, va bene?",
+      "transliteration": "Vado a prendere un caffè, va bene?",
+      "category": "Food",
+      "generated_at": "2026-11-29T17:01:52.355636"
+    },
+    {
+      "english": "Is this pizza spicy?",
+      "italian": "Questa pizza è piccante?",
+      "transliteration": "Questa pizza è piccante?",
+      "category": "Food",
+      "generated_at": "2026-11-29T17:01:52.355650"
+    },
+    {
+      "english": "Can I have some water, please?",
+      "italian": "Mi dà un po’ d’acqua, per favore?",
+      "transliteration": "Mi dà un po' d'acqua, per favore?",
+      "category": "Food",
+      "generated_at": "2026-11-29T17:01:52.355651"
     }
   ],
-  "last_updated": "2026-11-29T07:44:52.251521"
+  "last_updated": "2026-11-29T17:01:52.355653"
 }
