@@ -19798,7 +19798,28 @@
       "transliteration": "Mi dà un po' d'acqua, per favore?",
       "category": "Food",
       "generated_at": "2026-11-29T17:01:52.355651"
+    },
+    {
+      "english": "I’m just browsing, thanks.",
+      "italian": "Sto solo guardando, grazie.",
+      "transliteration": "Sto so-lo guar-dan-do, gra-zie.",
+      "category": "Shopping",
+      "generated_at": "2026-11-29T22:48:07.104039"
+    },
+    {
+      "english": "Where is the fitting room?",
+      "italian": "Dov’è il camerino?",
+      "transliteration": "Do-ve il ca-me-ri-no?",
+      "category": "Shopping",
+      "generated_at": "2026-11-29T22:48:07.104056"
+    },
+    {
+      "english": "How much does this cost?",
+      "italian": "Quanto costa questo?",
+      "transliteration": "Quan-to co-sta que-sto?",
+      "category": "Shopping",
+      "generated_at": "2026-11-29T22:48:07.104057"
     }
   ],
-  "last_updated": "2026-11-29T17:01:52.355653"
+  "last_updated": "2026-11-29T22:48:07.104059"
 }
