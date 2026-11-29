@@ -19756,7 +19756,28 @@
       "transliteration": "Bwon-jor-no, ko-me stai?",
       "category": "Greetings",
       "generated_at": "2026-11-28T22:33:42.580463"
+    },
+    {
+      "english": "I’ll be back in five minutes.",
+      "italian": "Torno tra cinque minuti.",
+      "transliteration": "Tor-no tra quin-che mi-nu-ti.",
+      "category": "Numbers",
+      "generated_at": "2026-11-29T07:44:52.251505"
+    },
+    {
+      "english": "It starts at eight o’clock sharp.",
+      "italian": "Comincia alle otto in punto.",
+      "transliteration": "Com-èin-cia al-le ot-to in pun-to.",
+      "category": "Numbers",
+      "generated_at": "2026-11-29T07:44:52.251517"
+    },
+    {
+      "english": "We need three things, just now.",
+      "italian": "Ci servono tre cose, adesso.",
+      "transliteration": "Ci ser-ve-no tre co-se, a-dés-so.",
+      "category": "Numbers",
+      "generated_at": "2026-11-29T07:44:52.251519"
     }
   ],
-  "last_updated": "2026-11-28T22:33:42.580465"
+  "last_updated": "2026-11-29T07:44:52.251521"
 }
