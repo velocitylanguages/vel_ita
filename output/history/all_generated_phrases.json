@@ -19819,7 +19819,28 @@
       "transliteration": "Quan-to co-sta que-sto?",
       "category": "Shopping",
       "generated_at": "2026-11-29T22:48:07.104057"
+    },
+    {
+      "english": "I’m running a bit late, sorry.",
+      "italian": "Sto un po' in ritardo, scusa.",
+      "transliteration": "Sto un po' in ritardo, scusa",
+      "category": "Work",
+      "generated_at": "2026-11-30T08:45:30.834384"
+    },
+    {
+      "english": "Can you help me for a moment?",
+      "italian": "Mi aiuti un attimo, per favore?",
+      "transliteration": "Mi aiuti un attimo, per favore",
+      "category": "Work",
+      "generated_at": "2026-11-30T08:45:30.834396"
+    },
+    {
+      "english": "What do you recommend, honestly?",
+      "italian": "Che cosa mi consigli, davvero?",
+      "transliteration": "Che cosa mi consigli, davvero",
+      "category": "Work",
+      "generated_at": "2026-11-30T08:45:30.834398"
     }
   ],
-  "last_updated": "2026-11-29T22:48:07.104059"
+  "last_updated": "2026-11-30T08:45:30.834399"
 }
