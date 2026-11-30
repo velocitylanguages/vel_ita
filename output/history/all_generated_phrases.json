@@ -19840,7 +19840,28 @@
       "transliteration": "Che cosa mi consigli, davvero",
       "category": "Work",
       "generated_at": "2026-11-30T08:45:30.834398"
+    },
+    {
+      "english": "Thank you, you really helped me.",
+      "italian": "Grazie, mi hai davvero aiutato.",
+      "transliteration": "Gra-tsee, mee hai da-ve-ro ai-yu-ta-to.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T21:33:55.286024"
+    },
+    {
+      "english": "I appreciate your time and attention.",
+      "italian": "Apprezzo il tuo tempo e la tua attenzione.",
+      "transliteration": "Ap-pret-tso il tuo tem-po e la tua at-ten-zee-o-ne.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T21:33:55.286037"
+    },
+    {
+      "english": "Thanks for checking in on me.",
+      "italian": "Grazie per esserti fatto sentire.",
+      "transliteration": "Gra-tsee per es-sser-ti fa-to sen-tee-re.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T21:33:55.286039"
     }
   ],
-  "last_updated": "2026-11-30T08:45:30.834399"
+  "last_updated": "2026-11-30T21:33:55.286041"
 }
