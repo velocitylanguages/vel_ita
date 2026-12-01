@@ -19882,7 +19882,28 @@
       "transliteration": "Og-gi ti-ra un ven-to for-te, che bot-ta!",
       "category": "Weather",
       "generated_at": "2026-12-01T07:11:01.025187"
+    },
+    {
+      "english": "Where is the nearest train station?",
+      "italian": "Dov’è la stazione del treno più vicina?",
+      "transliteration": "Dove la stazione del treno pìu vicina?",
+      "category": "Travel",
+      "generated_at": "2026-12-01T16:19:19.952034"
+    },
+    {
+      "english": "How much is a ticket to Rome?",
+      "italian": "Quanto costa un biglietto per Roma?",
+      "transliteration": "Quanto costa un biglietto per Roma?",
+      "category": "Travel",
+      "generated_at": "2026-12-01T16:19:19.952049"
+    },
+    {
+      "english": "Is there Wi‑Fi on this train?",
+      "italian": "C’è il Wi‑Fi su questo treno?",
+      "transliteration": "Che il Wi‑Fi su questo treno?",
+      "category": "Travel",
+      "generated_at": "2026-12-01T16:19:19.952050"
     }
   ],
-  "last_updated": "2026-12-01T07:11:01.025189"
+  "last_updated": "2026-12-01T16:19:19.952052"
 }
