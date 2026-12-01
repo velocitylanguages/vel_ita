@@ -19861,7 +19861,28 @@
       "transliteration": "Gra-tsee per es-sser-ti fa-to sen-tee-re.",
       "category": "Gratitude",
       "generated_at": "2026-11-30T21:33:55.286039"
+    },
+    {
+      "english": "It might rain later today, be careful.",
+      "italian": "Potrebbe piovere dopo, stai attento.",
+      "transliteration": "Po-te-bbe ro-vee-re do-po, stai at-ten-to.",
+      "category": "Weather",
+      "generated_at": "2026-12-01T07:11:01.025170"
+    },
+    {
+      "english": "Look, the sky is getting darker.",
+      "italian": "Guarda, il cielo sta diventando scuro.",
+      "transliteration": "Guar-da, il cie-lo sta di-ven-tan-do scu-ro.",
+      "category": "Weather",
+      "generated_at": "2026-12-01T07:11:01.025186"
+    },
+    {
+      "english": "The wind is strong today, wow!",
+      "italian": "Oggi tira un vento forte, che botta!",
+      "transliteration": "Og-gi ti-ra un ven-to for-te, che bot-ta!",
+      "category": "Weather",
+      "generated_at": "2026-12-01T07:11:01.025187"
     }
   ],
-  "last_updated": "2026-11-30T21:33:55.286041"
+  "last_updated": "2026-12-01T07:11:01.025189"
 }
