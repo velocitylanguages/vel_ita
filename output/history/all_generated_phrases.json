@@ -19903,7 +19903,28 @@
       "transliteration": "Che il Wi‑Fi su questo treno?",
       "category": "Travel",
       "generated_at": "2026-12-01T16:19:19.952050"
+    },
+    {
+      "english": "Sorry, I didn’t mean to bother you.",
+      "italian": "Mi dispiace, non volevo disturbarti.",
+      "transliteration": "Mi dissia-tsche, non vo-le-vo disturbar-ti.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-02T05:58:19.133414"
+    },
+    {
+      "english": "Sorry, it was my mistake.",
+      "italian": "Scusa, era colpa mia.",
+      "transliteration": "Scu-za, e-ra col-pa mi-a.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-02T05:58:19.133432"
+    },
+    {
+      "english": "I’m really sorry, I messed up.",
+      "italian": "Scusa davvero, ho combinato un casino.",
+      "transliteration": "Scu-za dav-ve-ro, ho com-bin-a-to un ca-si-no.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-02T05:58:19.133433"
     }
   ],
-  "last_updated": "2026-12-01T16:19:19.952052"
+  "last_updated": "2026-12-02T05:58:19.133435"
 }
