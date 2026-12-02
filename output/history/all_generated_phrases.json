@@ -19924,7 +19924,28 @@
       "transliteration": "Scu-za dav-ve-ro, ho com-bin-a-to un ca-si-no.",
       "category": "Apologizing",
       "generated_at": "2026-12-02T05:58:19.133433"
+    },
+    {
+      "english": "Hi, how’s it going today?",
+      "italian": "Ciao, come va oggi?",
+      "transliteration": "Ciao, come va odie?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-02T14:01:35.197673"
+    },
+    {
+      "english": "Not bad, and you?",
+      "italian": "Non c’è male, e tu?",
+      "transliteration": "Non c’è male, e tu?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-02T14:01:35.197689"
+    },
+    {
+      "english": "Long time no see!",
+      "italian": "Che bello rivederti!",
+      "transliteration": "Che bello rivederti!",
+      "category": "Small Talk",
+      "generated_at": "2026-12-02T14:01:35.197691"
     }
   ],
-  "last_updated": "2026-12-02T05:58:19.133435"
+  "last_updated": "2026-12-02T14:01:35.197693"
 }
