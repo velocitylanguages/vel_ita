@@ -20008,7 +20008,28 @@
       "transliteration": "Scrivilo giù, tienilo semplice.",
       "category": "Growth",
       "generated_at": "2026-12-03T18:23:54.819646"
+    },
+    {
+      "english": "Scusa, ho sbagliato, riprovo subito.",
+      "italian": "Scusa, ho sbagliato, riprovo subito.",
+      "transliteration": "Skoo-za, oh ahb-ya-to, rip-ro-vo soo-bee-to.",
+      "category": "Success",
+      "generated_at": "2026-12-04T01:17:06.243402"
+    },
+    {
+      "english": "Va bene così, continua senza pensarci troppo.",
+      "italian": "Va bene così, continua senza pensarci troppo.",
+      "transliteration": "Va ben-eh koh-si, kon-tee-nua sen-za pen-sar-chee trohp-po.",
+      "category": "Success",
+      "generated_at": "2026-12-04T01:17:06.243420"
+    },
+    {
+      "english": "Fai un respiro, poi ricomincia.",
+      "italian": "Fai un respiro, poi ricomincia.",
+      "transliteration": "Fai un res-pee-ro, poi rih-ko-min-cha.",
+      "category": "Success",
+      "generated_at": "2026-12-04T01:17:06.243422"
     }
   ],
-  "last_updated": "2026-12-03T18:23:54.819648"
+  "last_updated": "2026-12-04T01:17:06.243424"
 }
