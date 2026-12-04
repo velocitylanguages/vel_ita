@@ -20029,7 +20029,28 @@
       "transliteration": "Fai un res-pee-ro, poi rih-ko-min-cha.",
       "category": "Success",
       "generated_at": "2026-12-04T01:17:06.243422"
+    },
+    {
+      "english": "Mom, I’m home, how are you?",
+      "italian": "Mamma, sono a casa, come stai?",
+      "transliteration": "Mamma, sono a casa, come stai?",
+      "category": "Family",
+      "generated_at": "2026-12-04T17:11:48.735403"
+    },
+    {
+      "english": "Dad, can you help me, please?",
+      "italian": "Papà, mi aiuti, per favore?",
+      "transliteration": "Papa, mi aiuti, per favore?",
+      "category": "Family",
+      "generated_at": "2026-12-04T17:11:48.735415"
+    },
+    {
+      "english": "Let’s have dinner together tonight.",
+      "italian": "Facciamo cena insieme stasera.",
+      "transliteration": "Facciamo cena insieme stasera.",
+      "category": "Family",
+      "generated_at": "2026-12-04T17:11:48.735417"
     }
   ],
-  "last_updated": "2026-12-04T01:17:06.243424"
+  "last_updated": "2026-12-04T17:11:48.735419"
 }
