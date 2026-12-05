@@ -20113,7 +20113,28 @@
       "transliteration": "Posso andare in bagno?",
       "category": "School",
       "generated_at": "2026-12-05T17:21:31.456292"
+    },
+    {
+      "english": "What time is it, please?",
+      "italian": "Che ore sono, per favore?",
+      "transliteration": "Ke ore sono, per favóre?",
+      "category": "Time",
+      "generated_at": "2026-12-05T22:46:20.152807"
+    },
+    {
+      "english": "I’m running late, sorry!",
+      "italian": "Scusa, arrivo tardi!",
+      "transliteration": "Skúsa, arrivo tardi!",
+      "category": "Time",
+      "generated_at": "2026-12-05T22:46:20.152822"
+    },
+    {
+      "english": "We’ll meet at six.",
+      "italian": "Ci vediamo alle sei.",
+      "transliteration": "Ci vedia-mo alle sei.",
+      "category": "Time",
+      "generated_at": "2026-12-05T22:46:20.152823"
     }
   ],
-  "last_updated": "2026-12-05T17:21:31.456293"
+  "last_updated": "2026-12-05T22:46:20.152825"
 }
