@@ -20071,7 +20071,28 @@
       "transliteration": "Pri-ma dee scri-ve-re, pen-sa be-neh.",
       "category": "Wisdom",
       "generated_at": "2026-12-04T23:26:22.422453"
+    },
+    {
+      "english": "Could you go first, please?",
+      "italian": "Vai tu, per favore.",
+      "transliteration": "Vai tu, per favor(e).",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T08:06:52.413204"
+    },
+    {
+      "english": "I’ll wait a moment, no problem.",
+      "italian": "Aspetto un attimo, va bene.",
+      "transliteration": "Aspetto un attimo, va bene.",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T08:06:52.413217"
+    },
+    {
+      "english": "Let me carry that for you.",
+      "italian": "Ci penso io, te lo porto.",
+      "transliteration": "Ci penso io, te lo porto.",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T08:06:52.413219"
     }
   ],
-  "last_updated": "2026-12-04T23:26:22.422455"
+  "last_updated": "2026-12-05T08:06:52.413221"
 }
