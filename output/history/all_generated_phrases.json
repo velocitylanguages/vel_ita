@@ -20176,7 +20176,28 @@
       "transliteration": "Non devi far-lo tut-to da so-lo.",
       "category": "Self Improvement",
       "generated_at": "2026-12-06T17:18:48.330338"
+    },
+    {
+      "english": "Hi, can I get a cappuccino?",
+      "italian": "Ciao, posso avere un cappuccino?",
+      "transliteration": "Ciao, posso avere un cap-pù-chi-no?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-06T22:52:18.855862"
+    },
+    {
+      "english": "One espresso, please, to go.",
+      "italian": "Un espresso, per favore, da asporto.",
+      "transliteration": "Un es-pres-so, per fa-vo-re, da aspor-to.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-06T22:52:18.855874"
+    },
+    {
+      "english": "Is the Wi-Fi working right now?",
+      "italian": "Il Wi-Fi funziona adesso?",
+      "transliteration": "Il wai-fai fun-zio-na ades-so?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-06T22:52:18.855876"
     }
   ],
-  "last_updated": "2026-12-06T17:18:48.330341"
+  "last_updated": "2026-12-06T22:52:18.855878"
 }
