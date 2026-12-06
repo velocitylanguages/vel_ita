@@ -20134,7 +20134,28 @@
       "transliteration": "Ci vedia-mo alle sei.",
       "category": "Time",
       "generated_at": "2026-12-05T22:46:20.152823"
+    },
+    {
+      "english": "When I stumble, I don't stop.",
+      "italian": "Quando inciampo, non mi fermo.",
+      "transliteration": "Quan-do in-ciam-po, non mi fer-mo",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T07:53:58.452840"
+    },
+    {
+      "english": "I feel stuck, but I try again.",
+      "italian": "Mi sento bloccato, ma riprovo.",
+      "transliteration": "Mi sen-to bloc-ca-to, ma ri-pro-vo",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T07:53:58.452854"
+    },
+    {
+      "english": "Even if it’s late, I do it.",
+      "italian": "Anche se è tardi, lo faccio.",
+      "transliteration": "An-che se è tar-di, lo fac-cio",
+      "category": "Perseverance",
+      "generated_at": "2026-12-06T07:53:58.452856"
     }
   ],
-  "last_updated": "2026-12-05T22:46:20.152825"
+  "last_updated": "2026-12-06T07:53:58.452858"
 }
