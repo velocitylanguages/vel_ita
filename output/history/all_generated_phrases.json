@@ -20197,7 +20197,28 @@
       "transliteration": "Il wai-fai fun-zio-na ades-so?",
       "category": "Coffee Shop",
       "generated_at": "2026-12-06T22:52:18.855876"
+    },
+    {
+      "english": "I feel a bit sick today.",
+      "italian": "Oggi mi sento un po' male.",
+      "transliteration": "Oggi mi sento un po male",
+      "category": "Health",
+      "generated_at": "2026-12-07T08:39:20.945865"
+    },
+    {
+      "english": "My stomach hurts, I'm worried.",
+      "italian": "Mi fa male la pancia, mi preoccupa.",
+      "transliteration": "Mi fa male la pancia, mi preoccupa",
+      "category": "Health",
+      "generated_at": "2026-12-07T08:39:20.945882"
+    },
+    {
+      "english": "I have a sore throat.",
+      "italian": "Ho mal di gola.",
+      "transliteration": "Ho mal di gola",
+      "category": "Health",
+      "generated_at": "2026-12-07T08:39:20.945884"
     }
   ],
-  "last_updated": "2026-12-06T22:52:18.855878"
+  "last_updated": "2026-12-07T08:39:20.945886"
 }
