@@ -20218,7 +20218,28 @@
       "transliteration": "Ho mal di gola",
       "category": "Health",
       "generated_at": "2026-12-07T08:39:20.945884"
+    },
+    {
+      "english": "Thanks for always replying, it means a lot.",
+      "italian": "Grazie per rispondermi sempre, mi fa tanto.",
+      "transliteration": "GRA-tsie per ri-SPON-de-re sem-pre, mi fa TAN-to.",
+      "category": "Friendship",
+      "generated_at": "2026-12-07T22:01:05.929031"
+    },
+    {
+      "english": "I’m really glad we’re friends.",
+      "italian": "Sono davvero contento che siamo amici.",
+      "transliteration": "So-no da-VE-ro con-TEN-to che SIA-mo A-mici.",
+      "category": "Friendship",
+      "generated_at": "2026-12-07T22:01:05.929047"
+    },
+    {
+      "english": "You make even bad days better.",
+      "italian": "Tu rendi migliori anche le giornate brutte.",
+      "transliteration": "Tu REN-di MI-go-ri an-che le jor-NÂ-te BRUT-te.",
+      "category": "Friendship",
+      "generated_at": "2026-12-07T22:01:05.929049"
     }
   ],
-  "last_updated": "2026-12-07T08:39:20.945886"
+  "last_updated": "2026-12-07T22:01:05.929050"
 }
