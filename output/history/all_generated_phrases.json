@@ -20260,7 +20260,28 @@
       "transliteration": "Dìl-lo sèmplice, poi respì-ra",
       "category": "Inspiration",
       "generated_at": "2026-12-08T05:19:30.881425"
+    },
+    {
+      "english": "Hi! How’s it going today?",
+      "italian": "Ciao! Come va oggi?",
+      "transliteration": "Ciao! Come va oggi?",
+      "category": "Introductions",
+      "generated_at": "2026-12-08T11:03:39.787062"
+    },
+    {
+      "english": "Nice to meet you, I’m Luca.",
+      "italian": "Piacere, io sono Luca.",
+      "transliteration": "Piàcere, io sono Luca.",
+      "category": "Introductions",
+      "generated_at": "2026-12-08T11:03:39.787076"
+    },
+    {
+      "english": "Do you speak English, by any chance?",
+      "italian": "Parli inglese, per caso?",
+      "transliteration": "Parli inglese, per caso?",
+      "category": "Introductions",
+      "generated_at": "2026-12-08T11:03:39.787078"
     }
   ],
-  "last_updated": "2026-12-08T05:19:30.881426"
+  "last_updated": "2026-12-08T11:03:39.787081"
 }
