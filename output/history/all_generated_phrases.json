@@ -20281,7 +20281,28 @@
       "transliteration": "Parli inglese, per caso?",
       "category": "Introductions",
       "generated_at": "2026-12-08T11:03:39.787078"
+    },
+    {
+      "english": "I wake up, stretch a bit, and go.",
+      "italian": "Mi sveglio, mi stiracchio un po’, e via.",
+      "transliteration": "Mi svelyo, mi sti-ra-kyo un po’, e via.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T20:39:17.800257"
+    },
+    {
+      "english": "I grab coffee first, then I shower.",
+      "italian": "Prima prendo un caffè, poi faccio la doccia.",
+      "transliteration": "Pri-ma pren-do un caf-fè, poi fac-cyo la doccia.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T20:39:17.800273"
+    },
+    {
+      "english": "I check my phone while the kettle boils.",
+      "italian": "Controllo il telefono mentre bolle l’acqua.",
+      "transliteration": "Con-trol-lo il te-le-fò-no men-tre bol-le l’ak-qua.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-08T20:39:17.800275"
     }
   ],
-  "last_updated": "2026-12-08T11:03:39.787081"
+  "last_updated": "2026-12-08T20:39:17.800277"
 }
