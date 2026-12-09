@@ -20323,7 +20323,28 @@
       "transliteration": "La spe-ran-za mi fa an-da-re a-van-ti, com-que.",
       "category": "Hope",
       "generated_at": "2026-12-09T02:00:50.053394"
+    },
+    {
+      "english": "I’m happy today, davvero.",
+      "italian": "Sono felice oggi, davvero.",
+      "transliteration": "So-no fe-lice o-ggi, da-ve-ro.",
+      "category": "Emotions",
+      "generated_at": "2026-12-09T11:44:55.202106"
+    },
+    {
+      "english": "I’m thrilled about this, wow.",
+      "italian": "Sono super contento per questa cosa, wow.",
+      "transliteration": "So-no su-per con-ten-to per ques-ta co-sa, uow.",
+      "category": "Emotions",
+      "generated_at": "2026-12-09T11:44:55.202120"
+    },
+    {
+      "english": "I feel calm right now, finally.",
+      "italian": "Mi sento tranquillo adesso, finalmente.",
+      "transliteration": "Mi sen-to tran-quil-lo ades-so, fi-nal-men-te.",
+      "category": "Emotions",
+      "generated_at": "2026-12-09T11:44:55.202122"
     }
   ],
-  "last_updated": "2026-12-09T02:00:50.053396"
+  "last_updated": "2026-12-09T11:44:55.202123"
 }
