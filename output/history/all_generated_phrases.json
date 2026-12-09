@@ -20344,7 +20344,28 @@
       "transliteration": "Mi sen-to tran-quil-lo ades-so, fi-nal-men-te.",
       "category": "Emotions",
       "generated_at": "2026-12-09T11:44:55.202122"
+    },
+    {
+      "english": "I face it, one sip at a time.",
+      "italian": "Lo affronto, un sorso alla volta.",
+      "transliteration": "Lo afronto, un sorso alla volta.",
+      "category": "Courage",
+      "generated_at": "2026-12-09T23:34:56.935595"
+    },
+    {
+      "english": "Slow down, I can handle this.",
+      "italian": "Rallento, posso gestirla.",
+      "transliteration": "Rallento, posso gestirla.",
+      "category": "Courage",
+      "generated_at": "2026-12-09T23:34:56.935607"
+    },
+    {
+      "english": "Even nerves can’t stop me.",
+      "italian": "Neanche l’ansia mi ferma.",
+      "transliteration": "Neanche l’ansia mi ferma.",
+      "category": "Courage",
+      "generated_at": "2026-12-09T23:34:56.935609"
     }
   ],
-  "last_updated": "2026-12-09T11:44:55.202123"
+  "last_updated": "2026-12-09T23:34:56.935611"
 }
