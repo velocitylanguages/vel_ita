@@ -20386,7 +20386,28 @@
       "transliteration": "Mi fermo un attimo, poi kèlgo cosa konta.",
       "category": "Purpose",
       "generated_at": "2026-12-10T06:22:55.903639"
+    },
+    {
+      "english": "Walk straight, then keep to the left.",
+      "italian": "Vai dritto, poi resta a sinistra.",
+      "transliteration": "Vai dritto, poi resta a sinistra.",
+      "category": "Directions",
+      "generated_at": "2026-12-10T14:40:13.298957"
+    },
+    {
+      "english": "Take the first right, okay?",
+      "italian": "Prendi la prima a destra, va bene?",
+      "transliteration": "Prendi la prima a destra, va bene?",
+      "category": "Directions",
+      "generated_at": "2026-12-10T14:40:13.298979"
+    },
+    {
+      "english": "Go past the bakery, then turn.",
+      "italian": "Vai oltre la panetteria, poi gira.",
+      "transliteration": "Vai oltr la panetteria, poi gira.",
+      "category": "Directions",
+      "generated_at": "2026-12-10T14:40:13.298981"
     }
   ],
-  "last_updated": "2026-12-10T06:22:55.903641"
+  "last_updated": "2026-12-10T14:40:13.298983"
 }
