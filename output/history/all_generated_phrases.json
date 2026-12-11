@@ -20449,7 +20449,28 @@
       "transliteration": "È tornato il sole, che bello.",
       "category": "Weather",
       "generated_at": "2026-12-11T08:10:41.781225"
+    },
+    {
+      "english": "Breathe, then let it go.",
+      "italian": "Respira, poi lascia perdere.",
+      "transliteration": "Re-spi-ra, poi la-scia per-de-re.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T15:28:16.425309"
+    },
+    {
+      "english": "Okay, va bene così, davvero.",
+      "italian": "Va bene così, davvero.",
+      "transliteration": "Va be-ne co-sì, dav-ve-ro.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T15:28:16.425321"
+    },
+    {
+      "english": "Relax, non è il momento.",
+      "italian": "Tranquillo, non è il momento.",
+      "transliteration": "Tran-quil-lo, non è il mo-men-to.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T15:28:16.425323"
     }
   ],
-  "last_updated": "2026-12-11T08:10:41.781226"
+  "last_updated": "2026-12-11T15:28:16.425325"
 }
