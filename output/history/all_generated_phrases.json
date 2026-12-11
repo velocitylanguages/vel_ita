@@ -20407,7 +20407,28 @@
       "transliteration": "Vai oltr la panetteria, poi gira.",
       "category": "Directions",
       "generated_at": "2026-12-10T14:40:13.298981"
+    },
+    {
+      "english": "I forgive you, davvero, adesso.",
+      "italian": "Ti perdono davvero, adesso.",
+      "transliteration": "Ti per-dó-no da-ve-ro, adesso",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T01:44:33.561158"
+    },
+    {
+      "english": "I let go, without making a scene.",
+      "italian": "Lascio perdere, senza fare storie.",
+      "transliteration": "La-scio per-dé-re, sen-za fa-re sto-rie",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T01:44:33.561170"
+    },
+    {
+      "english": "My heart calms down, little by little.",
+      "italian": "Il cuore si calma, poco alla volta.",
+      "transliteration": "Il cuo-re si cal-ma, po-co al-la vol-ta",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T01:44:33.561172"
     }
   ],
-  "last_updated": "2026-12-10T14:40:13.298983"
+  "last_updated": "2026-12-11T01:44:33.561174"
 }
