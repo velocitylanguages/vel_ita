@@ -20428,7 +20428,28 @@
       "transliteration": "Il cuo-re si cal-ma, po-co al-la vol-ta",
       "category": "Forgiveness",
       "generated_at": "2026-12-11T01:44:33.561172"
+    },
+    {
+      "english": "The forecast says rain this afternoon.",
+      "italian": "Il meteo dà pioggia questo pomeriggio.",
+      "transliteration": "Il meteo da pioggia questo pomeriggio.",
+      "category": "Weather",
+      "generated_at": "2026-12-11T08:10:41.781208"
+    },
+    {
+      "english": "There’s fog in the morning.",
+      "italian": "Al mattino c’è la nebbia.",
+      "transliteration": "Al mattino c’è la nebbia.",
+      "category": "Weather",
+      "generated_at": "2026-12-11T08:10:41.781223"
+    },
+    {
+      "english": "The sun is out again, great.",
+      "italian": "È tornato il sole, che bello.",
+      "transliteration": "È tornato il sole, che bello.",
+      "category": "Weather",
+      "generated_at": "2026-12-11T08:10:41.781225"
     }
   ],
-  "last_updated": "2026-12-11T01:44:33.561174"
+  "last_updated": "2026-12-11T08:10:41.781226"
 }
