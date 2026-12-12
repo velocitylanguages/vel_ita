@@ -20470,7 +20470,28 @@
       "transliteration": "Tran-quil-lo, non è il mo-men-to.",
       "category": "Inner Peace",
       "generated_at": "2026-12-11T15:28:16.425323"
+    },
+    {
+      "english": "Do you have this in another size?",
+      "italian": "Ce l'avete in un'altra taglia?",
+      "transliteration": "Che l'avete in un-altra taglia?",
+      "category": "Shopping",
+      "generated_at": "2026-12-12T01:43:05.353692"
+    },
+    {
+      "english": "Can I try this on, please?",
+      "italian": "Posso provarlo, per favore?",
+      "transliteration": "Posso provarlo, per favore?",
+      "category": "Shopping",
+      "generated_at": "2026-12-12T01:43:05.353705"
+    },
+    {
+      "english": "Do you have it in blue?",
+      "italian": "Lo avete in blu?",
+      "transliteration": "Lo avete in blu?",
+      "category": "Shopping",
+      "generated_at": "2026-12-12T01:43:05.353706"
     }
   ],
-  "last_updated": "2026-12-11T15:28:16.425325"
+  "last_updated": "2026-12-12T01:43:05.353708"
 }
