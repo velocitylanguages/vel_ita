@@ -20596,7 +20596,28 @@
       "transliteration": "Lascia andare la tensione dalle spalle.",
       "category": "Mindfulness",
       "generated_at": "2026-12-13T13:40:03.188694"
+    },
+    {
+      "english": "Mom, I made it back safe.",
+      "italian": "Mamma, sono tornato sano e salvo.",
+      "transliteration": "Mam-ma, sono tor-na-to sa-no e sal-vo.",
+      "category": "Family",
+      "generated_at": "2026-12-13T23:57:05.801310"
+    },
+    {
+      "english": "Dad, I’m stuck, can you come?",
+      "italian": "Papà, sono bloccato, vieni per favore?",
+      "transliteration": "Pa-pà, so-no bloc-ca-to, vie-ni per fa-vo-re?",
+      "category": "Family",
+      "generated_at": "2026-12-13T23:57:05.801322"
+    },
+    {
+      "english": "Mom, are we going out later?",
+      "italian": "Mamma, usciamo più tardi?",
+      "transliteration": "Mam-ma, u-scia-mo più tar-di?",
+      "category": "Family",
+      "generated_at": "2026-12-13T23:57:05.801324"
     }
   ],
-  "last_updated": "2026-12-13T13:40:03.188696"
+  "last_updated": "2026-12-13T23:57:05.801326"
 }
