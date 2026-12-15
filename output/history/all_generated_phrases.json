@@ -20659,7 +20659,28 @@
       "transliteration": "Rim-mettii pie-di a po-sto, e ri-par-ti.",
       "category": "Strength",
       "generated_at": "2026-12-14T14:35:33.797202"
+    },
+    {
+      "english": "I’ll have a cappuccino, please.",
+      "italian": "Prendo un cappuccino, per favore.",
+      "transliteration": "Prendo un cappuccino, per favore.",
+      "category": "Food",
+      "generated_at": "2026-12-15T05:24:59.277436"
+    },
+    {
+      "english": "This bread is still warm, right?",
+      "italian": "Questo pane è ancora caldo, vero?",
+      "transliteration": "Quest-o pane è an-cò-ra cal-do, ve-ro?",
+      "category": "Food",
+      "generated_at": "2026-12-15T05:24:59.277452"
+    },
+    {
+      "english": "Could you bring me a fork?",
+      "italian": "Mi porti una forchetta, per favore.",
+      "transliteration": "Mi porti u-na for-chet-ta, per fa-vo-re.",
+      "category": "Food",
+      "generated_at": "2026-12-15T05:24:59.277455"
     }
   ],
-  "last_updated": "2026-12-14T14:35:33.797204"
+  "last_updated": "2026-12-15T05:24:59.277457"
 }
