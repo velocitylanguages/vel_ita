@@ -20743,7 +20743,28 @@
       "transliteration": "Il tuo sup-por-to ren-de tut-to più fa-chi-le.",
       "category": "Gratitude",
       "generated_at": "2026-12-16T03:50:56.359548"
+    },
+    {
+      "english": "Hi! Long time, how are you?",
+      "italian": "Ciao! Che piacere, come va?",
+      "transliteration": "Ciao! Che piacere, come va?",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T07:46:09.734378"
+    },
+    {
+      "english": "Hello, how’s your day going so far?",
+      "italian": "Ciao, come sta andando la tua giornata?",
+      "transliteration": "Ciao, come sta andando la tua giornata?",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T07:46:09.734394"
+    },
+    {
+      "english": "Hey, are you doing okay today?",
+      "italian": "Ehi, tutto bene oggi?",
+      "transliteration": "Ehi, tutto bene oggi?",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T07:46:09.734396"
     }
   ],
-  "last_updated": "2026-12-16T03:50:56.359550"
+  "last_updated": "2026-12-16T07:46:09.734398"
 }
