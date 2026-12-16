@@ -20764,7 +20764,28 @@
       "transliteration": "Ehi, tutto bene oggi?",
       "category": "Greetings",
       "generated_at": "2026-12-16T07:46:09.734396"
+    },
+    {
+      "english": "Tell yourself, it’s going to work.",
+      "italian": "Di a te stesso che andrà bene.",
+      "transliteration": "Di a te stesso che andrà bene.",
+      "category": "Success",
+      "generated_at": "2026-12-16T11:50:49.248809"
+    },
+    {
+      "english": "Do one thing, then check in.",
+      "italian": "Fai una cosa, poi ricontrolla.",
+      "transliteration": "Fai una cosa, poi ricontrolla.",
+      "category": "Success",
+      "generated_at": "2026-12-16T11:50:49.248821"
+    },
+    {
+      "english": "You don’t have to rush today.",
+      "italian": "Oggi non devi correre.",
+      "transliteration": "Oggi non devi correre.",
+      "category": "Success",
+      "generated_at": "2026-12-16T11:50:49.248823"
     }
   ],
-  "last_updated": "2026-12-16T07:46:09.734398"
+  "last_updated": "2026-12-16T11:50:49.248825"
 }
