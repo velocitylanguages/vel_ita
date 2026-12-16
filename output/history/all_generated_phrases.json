@@ -20806,7 +20806,28 @@
       "transliteration": "Riprovo, non è un problema.",
       "category": "Perseverance",
       "generated_at": "2026-12-16T19:02:12.125079"
+    },
+    {
+      "english": "Hey, what are you up to today?",
+      "italian": "Ehi, che fai oggi?",
+      "transliteration": "Ehi, che fai oggi?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-16T23:10:59.673033"
+    },
+    {
+      "english": "What’s new with you lately?",
+      "italian": "Novità da te, ultimamente?",
+      "transliteration": "Novità da te, ultimamente?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-16T23:10:59.673048"
+    },
+    {
+      "english": "How’s work going for you?",
+      "italian": "Come va il lavoro, tutto bene?",
+      "transliteration": "Come va il lavoro, tutto bene?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-16T23:10:59.673050"
     }
   ],
-  "last_updated": "2026-12-16T19:02:12.125081"
+  "last_updated": "2026-12-16T23:10:59.673051"
 }
