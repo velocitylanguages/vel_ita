@@ -20785,7 +20785,28 @@
       "transliteration": "Oggi non devi correre.",
       "category": "Success",
       "generated_at": "2026-12-16T11:50:49.248823"
+    },
+    {
+      "english": "It’s tough, but I keep going.",
+      "italian": "È dura, ma continuo.",
+      "transliteration": "È dura, ma continuo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T19:02:12.125063"
+    },
+    {
+      "english": "Even if I fail, I learn.",
+      "italian": "Se sbaglio, imparo.",
+      "transliteration": "Se sbaglio, imparo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T19:02:12.125077"
+    },
+    {
+      "english": "I try again, no big deal.",
+      "italian": "Riprovo, non è un problema.",
+      "transliteration": "Riprovo, non è un problema.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T19:02:12.125079"
     }
   ],
-  "last_updated": "2026-12-16T11:50:49.248825"
+  "last_updated": "2026-12-16T19:02:12.125081"
 }
