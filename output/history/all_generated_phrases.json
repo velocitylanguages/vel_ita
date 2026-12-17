@@ -20869,7 +20869,28 @@
       "transliteration": "Rallenta un attimo, sei al sicuro.",
       "category": "Balance",
       "generated_at": "2026-12-17T15:15:28.481683"
+    },
+    {
+      "english": "Breathe in, poi riparti con calma.",
+      "italian": "Respira, poi riparti con calma.",
+      "transliteration": "Re-spi-ra, poi ri-par-ti con cal-ma.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T20:43:23.337535"
+    },
+    {
+      "english": "Step by step, non avere fretta.",
+      "italian": "Piano piano, non avere fretta.",
+      "transliteration": "Pi-a-no pi-a-no, non a-ve-re fret-ta.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T20:43:23.337549"
+    },
+    {
+      "english": "Let the light guide you today.",
+      "italian": "Lascia che la luce ti guidi oggi.",
+      "transliteration": "La-scia che la lu-ce ti gu-di o-ggi.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-17T20:43:23.337553"
     }
   ],
-  "last_updated": "2026-12-17T15:15:28.481684"
+  "last_updated": "2026-12-17T20:43:23.337555"
 }
