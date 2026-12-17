@@ -20827,7 +20827,28 @@
       "transliteration": "Come va il lavoro, tutto bene?",
       "category": "Small Talk",
       "generated_at": "2026-12-16T23:10:59.673050"
+    },
+    {
+      "english": "I’ve got this, even if it’s tough.",
+      "italian": "Ce la faccio, anche se è difficile.",
+      "transliteration": "Ce la faccio, anke se è difficile.",
+      "category": "Confidence",
+      "generated_at": "2026-12-17T06:14:17.556465"
+    },
+    {
+      "english": "It’ll work out, step by step.",
+      "italian": "Andrà tutto bene, un passo alla volta.",
+      "transliteration": "Andrà tutto bene, un passo alla volta.",
+      "category": "Confidence",
+      "generated_at": "2026-12-17T06:14:17.556478"
+    },
+    {
+      "english": "I’m nervous, but I can manage.",
+      "italian": "Sono in ansia, ma me la cavo.",
+      "transliteration": "Sono in ansia, ma me la cavo.",
+      "category": "Confidence",
+      "generated_at": "2026-12-17T06:14:17.556480"
     }
   ],
-  "last_updated": "2026-12-16T23:10:59.673051"
+  "last_updated": "2026-12-17T06:14:17.556482"
 }
