@@ -20932,7 +20932,28 @@
       "transliteration": "Da quale binario parte questo treno?",
       "category": "Travel",
       "generated_at": "2026-12-18T15:10:13.697172"
+    },
+    {
+      "english": "I’ll be right back, don’t worry.",
+      "italian": "Vado subito, non preoccuparti.",
+      "transliteration": "VA-do su-bi-to, non pre-oc-cu-par-ti.",
+      "category": "Work",
+      "generated_at": "2026-12-18T20:43:00.868336"
+    },
+    {
+      "english": "Let me check the details quickly.",
+      "italian": "Controllo subito i dettagli.",
+      "transliteration": "Con-trol-lo su-bi-toi det-ta-gli.",
+      "category": "Work",
+      "generated_at": "2026-12-18T20:43:00.868349"
+    },
+    {
+      "english": "Can we wrap this up today?",
+      "italian": "Possiamo chiuderla oggi, va bene?",
+      "transliteration": "Pos-sia-mo chiu-der-la og-gi, va be-ne?",
+      "category": "Work",
+      "generated_at": "2026-12-18T20:43:00.868351"
     }
   ],
-  "last_updated": "2026-12-18T15:10:13.697174"
+  "last_updated": "2026-12-18T20:43:00.868353"
 }
