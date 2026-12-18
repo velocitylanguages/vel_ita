@@ -20890,7 +20890,28 @@
       "transliteration": "La-scia che la lu-ce ti gu-di o-ggi.",
       "category": "Inspiration",
       "generated_at": "2026-12-17T20:43:23.337553"
+    },
+    {
+      "english": "Sorry, I spoke too quickly.",
+      "italian": "Scusa, ho parlato troppo in fretta.",
+      "transliteration": "Skúza, o parlato troppo in frétta.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-18T05:40:19.041155"
+    },
+    {
+      "english": "Sorry, I didn’t understand you.",
+      "italian": "Mi dispiace, non ti ho capito.",
+      "transliteration": "Mi dispiáce, non ti ho cápito.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-18T05:40:19.041167"
+    },
+    {
+      "english": "Sorry, that’s my fault.",
+      "italian": "Scusa, è colpa mia.",
+      "transliteration": "Skúza, é colpa mía.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-18T05:40:19.041169"
     }
   ],
-  "last_updated": "2026-12-17T20:43:23.337555"
+  "last_updated": "2026-12-18T05:40:19.041171"
 }
