@@ -20911,7 +20911,28 @@
       "transliteration": "Skúza, é colpa mía.",
       "category": "Apologizing",
       "generated_at": "2026-12-18T05:40:19.041169"
+    },
+    {
+      "english": "Hi, I need help, please.",
+      "italian": "Ciao, mi serve aiuto, per favore.",
+      "transliteration": "Ciao, mi serve aiuto, per favore.",
+      "category": "Travel",
+      "generated_at": "2026-12-18T15:10:13.697154"
+    },
+    {
+      "english": "Where can I buy a ticket?",
+      "italian": "Dove posso comprare un biglietto?",
+      "transliteration": "Dove posso comprare un biglietto?",
+      "category": "Travel",
+      "generated_at": "2026-12-18T15:10:13.697170"
+    },
+    {
+      "english": "Which platform does this train leave from?",
+      "italian": "Da quale binario parte questo treno?",
+      "transliteration": "Da quale binario parte questo treno?",
+      "category": "Travel",
+      "generated_at": "2026-12-18T15:10:13.697172"
     }
   ],
-  "last_updated": "2026-12-18T05:40:19.041171"
+  "last_updated": "2026-12-18T15:10:13.697174"
 }
