@@ -20953,7 +20953,28 @@
       "transliteration": "Pos-sia-mo chiu-der-la og-gi, va be-ne?",
       "category": "Work",
       "generated_at": "2026-12-18T20:43:00.868351"
+    },
+    {
+      "english": "I’m scared, ma faccio lo stesso.",
+      "italian": "Ho paura, ma lo faccio lo stesso.",
+      "transliteration": "O pAura, ma lo Faccio lo sTEsso",
+      "category": "Courage",
+      "generated_at": "2026-12-19T05:30:26.024524"
+    },
+    {
+      "english": "Let it hurt, then keep walking.",
+      "italian": "Può far male, ma continuo a camminare.",
+      "transliteration": "Può far MAle, ma kUOMino a kamMInare",
+      "category": "Courage",
+      "generated_at": "2026-12-19T05:30:26.024546"
+    },
+    {
+      "english": "I pause, poi scelgo coraggio.",
+      "italian": "Mi fermo un attimo, poi scelgo coraggio.",
+      "transliteration": "Mi ferMO un attiMO, poi skeLGO koRAggio",
+      "category": "Courage",
+      "generated_at": "2026-12-19T05:30:26.024548"
     }
   ],
-  "last_updated": "2026-12-18T20:43:00.868353"
+  "last_updated": "2026-12-19T05:30:26.024550"
 }
