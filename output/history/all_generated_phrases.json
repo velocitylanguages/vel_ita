@@ -20995,7 +20995,28 @@
       "transliteration": "Il naso è chiuso, respiro male.",
       "category": "Health",
       "generated_at": "2026-12-19T14:25:06.092409"
+    },
+    {
+      "english": "I’m feeling great, finally free.",
+      "italian": "Mi sento benissimo, finalmente libero.",
+      "transliteration": "Mi sento benISSimo, finALmente libERO.",
+      "category": "Emotions",
+      "generated_at": "2026-12-19T19:56:19.067764"
+    },
+    {
+      "english": "I’m proud of you, honestly.",
+      "italian": "Sono fiero di te, davvero.",
+      "transliteration": "SOnO FIero di te, DAVvero.",
+      "category": "Emotions",
+      "generated_at": "2026-12-19T19:56:19.067781"
+    },
+    {
+      "english": "I’m excited, I can’t wait.",
+      "italian": "Sono eccitato, non vedo l’ora.",
+      "transliteration": "SOnO ec-SSIta-to, non VEdo l’Ora.",
+      "category": "Emotions",
+      "generated_at": "2026-12-19T19:56:19.067782"
     }
   ],
-  "last_updated": "2026-12-19T14:25:06.092411"
+  "last_updated": "2026-12-19T19:56:19.067785"
 }
