@@ -20974,7 +20974,28 @@
       "transliteration": "Mi ferMO un attiMO, poi skeLGO koRAggio",
       "category": "Courage",
       "generated_at": "2026-12-19T05:30:26.024548"
+    },
+    {
+      "english": "I’m feeling dizzy, I need a rest.",
+      "italian": "Mi gira la testa, vado a riposarmi.",
+      "transliteration": "Mi djira la testa, vado a riposarmi.",
+      "category": "Health",
+      "generated_at": "2026-12-19T14:25:06.092390"
+    },
+    {
+      "english": "I have chills, I think I’m catching a cold.",
+      "italian": "Ho i brividi, credo mi stia venendo il raffreddore.",
+      "transliteration": "Hoi brividi, credo mi stia venendo il raffreddore.",
+      "category": "Health",
+      "generated_at": "2026-12-19T14:25:06.092408"
+    },
+    {
+      "english": "My nose is blocked, I can’t breathe well.",
+      "italian": "Il naso è chiuso, respiro male.",
+      "transliteration": "Il naso è chiuso, respiro male.",
+      "category": "Health",
+      "generated_at": "2026-12-19T14:25:06.092409"
     }
   ],
-  "last_updated": "2026-12-19T05:30:26.024550"
+  "last_updated": "2026-12-19T14:25:06.092411"
 }
