@@ -21016,7 +21016,28 @@
       "transliteration": "SOnO ec-SSIta-to, non VEdo l’Ora.",
       "category": "Emotions",
       "generated_at": "2026-12-19T19:56:19.067782"
+    },
+    {
+      "english": "Where is my locker, please?",
+      "italian": "Dov’è il mio armadietto?",
+      "transliteration": "Dove’ il mio armadietto?",
+      "category": "School",
+      "generated_at": "2026-12-20T05:22:48.710799"
+    },
+    {
+      "english": "The teacher is here now.",
+      "italian": "La professoressa è già arrivata.",
+      "transliteration": "La professoressa è già arrivata.",
+      "category": "School",
+      "generated_at": "2026-12-20T05:22:48.710813"
+    },
+    {
+      "english": "Please, can you repeat that?",
+      "italian": "Per favore, me lo ripeti?",
+      "transliteration": "Per favore, me lo ripeti?",
+      "category": "School",
+      "generated_at": "2026-12-20T05:22:48.710815"
     }
   ],
-  "last_updated": "2026-12-19T19:56:19.067785"
+  "last_updated": "2026-12-20T05:22:48.710817"
 }
