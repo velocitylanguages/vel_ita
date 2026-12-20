@@ -21058,7 +21058,28 @@
       "transliteration": "K ui si paga kon la karta?",
       "category": "Shopping",
       "generated_at": "2026-12-20T14:42:32.513879"
+    },
+    {
+      "english": "I’ll see you in ten minutes.",
+      "italian": "Ci vediamo tra dieci minuti.",
+      "transliteration": "Ci vediamo tra dieci minuti",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T20:14:37.554114"
+    },
+    {
+      "english": "Let’s meet at seven tonight.",
+      "italian": "Ci vediamo stasera alle sette.",
+      "transliteration": "Ci vediamo stasera alle sette",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T20:14:37.554127"
+    },
+    {
+      "english": "Turn left at the second street.",
+      "italian": "Gira alla seconda strada, a sinistra.",
+      "transliteration": "Gira alla seconda strada, a sinistra",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T20:14:37.554128"
     }
   ],
-  "last_updated": "2026-12-20T14:42:32.513881"
+  "last_updated": "2026-12-20T20:14:37.554130"
 }
