@@ -21037,7 +21037,28 @@
       "transliteration": "Per favore, me lo ripeti?",
       "category": "School",
       "generated_at": "2026-12-20T05:22:48.710815"
+    },
+    {
+      "english": "Do you have this on sale?",
+      "italian": "Ce l'avete in sconto?",
+      "transliteration": "Chel-avete in skontso?",
+      "category": "Shopping",
+      "generated_at": "2026-12-20T14:42:32.513866"
+    },
+    {
+      "english": "I’m looking for something for winter.",
+      "italian": "Sto cercando qualcosa per l’inverno.",
+      "transliteration": "Sto kertando kvalitkosa per l-inverno",
+      "category": "Shopping",
+      "generated_at": "2026-12-20T14:42:32.513877"
+    },
+    {
+      "english": "Do you take card here?",
+      "italian": "Qui si paga con la carta?",
+      "transliteration": "K ui si paga kon la karta?",
+      "category": "Shopping",
+      "generated_at": "2026-12-20T14:42:32.513879"
     }
   ],
-  "last_updated": "2026-12-20T05:22:48.710817"
+  "last_updated": "2026-12-20T14:42:32.513881"
 }
