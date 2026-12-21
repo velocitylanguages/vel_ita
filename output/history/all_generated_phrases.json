@@ -21079,7 +21079,28 @@
       "transliteration": "Gira alla seconda strada, a sinistra",
       "category": "Numbers",
       "generated_at": "2026-12-20T20:14:37.554128"
+    },
+    {
+      "english": "Hi, I’d like a table for two, please.",
+      "italian": "Ciao, vorrei un tavolo per due, per favore.",
+      "transliteration": "Chao, vorrei un tavolo per due, per favore.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-21T05:57:18.098881"
+    },
+    {
+      "english": "Can we see the menu, please?",
+      "italian": "Possiamo vedere il menu, per favore?",
+      "transliteration": "Possiamo vedere il menu, per favore?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-21T05:57:18.098896"
+    },
+    {
+      "english": "What do you recommend today?",
+      "italian": "Cosa mi consigliate oggi?",
+      "transliteration": "Cosa mi consigliate oggi?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-21T05:57:18.098898"
     }
   ],
-  "last_updated": "2026-12-20T20:14:37.554130"
+  "last_updated": "2026-12-21T05:57:18.098900"
 }
