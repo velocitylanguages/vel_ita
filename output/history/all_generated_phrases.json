@@ -21100,7 +21100,28 @@
       "transliteration": "Cosa mi consigliate oggi?",
       "category": "Restaurant",
       "generated_at": "2026-12-21T05:57:18.098898"
+    },
+    {
+      "english": "Your message always cheers me up.",
+      "italian": "Il tuo messaggio mi tira su sempre.",
+      "transliteration": "Il tuo messaggio mi tira su sempré.",
+      "category": "Friendship",
+      "generated_at": "2026-12-21T18:01:02.328961"
+    },
+    {
+      "english": "We check in, and I feel better.",
+      "italian": "Ci sentiamo, e mi sento meglio.",
+      "transliteration": "Ci sentiamo, e mi sento meglio.",
+      "category": "Friendship",
+      "generated_at": "2026-12-21T18:01:02.328981"
+    },
+    {
+      "english": "When you call, everything calms down.",
+      "italian": "Quando mi chiami, tutto si calma.",
+      "transliteration": "Quando mi chiami, tutto si calma.",
+      "category": "Friendship",
+      "generated_at": "2026-12-21T18:01:02.328983"
     }
   ],
-  "last_updated": "2026-12-21T05:57:18.098900"
+  "last_updated": "2026-12-21T18:01:02.328985"
 }
