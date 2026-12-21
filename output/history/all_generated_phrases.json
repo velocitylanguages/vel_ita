@@ -21121,7 +21121,28 @@
       "transliteration": "Quando mi chiami, tutto si calma.",
       "category": "Friendship",
       "generated_at": "2026-12-21T18:01:02.328983"
+    },
+    {
+      "english": "Hi, I’ll have a cappuccino, please.",
+      "italian": "Ciao, prendo un cappuccino, per favore.",
+      "transliteration": "Ciao, prendo un cappuccino, per favore.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-21T23:12:03.775256"
+    },
+    {
+      "english": "Do you have oat milk for coffee?",
+      "italian": "Avete latte d’avena per il caffè?",
+      "transliteration": "Avete latte d’avena per il caffè?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-21T23:12:03.775272"
+    },
+    {
+      "english": "Can I get it without sugar?",
+      "italian": "Me lo fai senza zucchero?",
+      "transliteration": "Me lo fai senza zucchero?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-21T23:12:03.775274"
     }
   ],
-  "last_updated": "2026-12-21T18:01:02.328985"
+  "last_updated": "2026-12-21T23:12:03.775275"
 }
