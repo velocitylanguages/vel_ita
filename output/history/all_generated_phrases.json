@@ -21184,7 +21184,28 @@
       "transliteration": "Sta-se-ra ti vo-glio vi-ci-no",
       "category": "Love",
       "generated_at": "2026-12-22T16:00:28.581495"
+    },
+    {
+      "english": "Mom, I’m heading out now, okay?",
+      "italian": "Mamma, vado fuori adesso, va bene?",
+      "transliteration": "Mamma, vado fuo-ri ades-so, va be-ne?",
+      "category": "Family",
+      "generated_at": "2026-12-22T21:38:42.314904"
+    },
+    {
+      "english": "Dad, I can’t find my keys.",
+      "italian": "Papà, non trovo le mie chiavi.",
+      "transliteration": "Papà, non tro-vo le mie kìa-vi",
+      "category": "Family",
+      "generated_at": "2026-12-22T21:38:42.314920"
+    },
+    {
+      "english": "Mom, I forgot to call you.",
+      "italian": "Mamma, ho dimenticato di chiamarti.",
+      "transliteration": "Mamma, o dimen-ti-ca-to di chia-mar-ti",
+      "category": "Family",
+      "generated_at": "2026-12-22T21:38:42.314921"
     }
   ],
-  "last_updated": "2026-12-22T16:00:28.581497"
+  "last_updated": "2026-12-22T21:38:42.314923"
 }
