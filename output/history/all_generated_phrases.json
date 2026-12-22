@@ -21142,7 +21142,28 @@
       "transliteration": "Me lo fai senza zucchero?",
       "category": "Coffee Shop",
       "generated_at": "2026-12-21T23:12:03.775274"
+    },
+    {
+      "english": "I wake up and open the curtains.",
+      "italian": "Mi sveglio e apro le tende.",
+      "transliteration": "Mi sveglio e apro le tende.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T06:53:56.723778"
+    },
+    {
+      "english": "I head to the bathroom right away.",
+      "italian": "Vado subito in bagno.",
+      "transliteration": "Vado subito in bagno.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T06:53:56.723797"
+    },
+    {
+      "english": "I brush my teeth, then splash water.",
+      "italian": "Mi lavo i denti, poi mi sciacquo.",
+      "transliteration": "Mi lavoi denti, poi mi sciacquo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T06:53:56.723798"
     }
   ],
-  "last_updated": "2026-12-21T23:12:03.775275"
+  "last_updated": "2026-12-22T06:53:56.723801"
 }
