@@ -21289,7 +21289,28 @@
       "transliteration": "Fai eh-ro-ree, eh rhee-dee oon poh.",
       "category": "Motivation",
       "generated_at": "2026-12-24T06:27:41.686923"
+    },
+    {
+      "english": "Turn right at the next street, please.",
+      "italian": "Gira a destra alla prossima strada, per favore.",
+      "transliteration": "Gira a destra alla prossima strada, per favore.",
+      "category": "Directions",
+      "generated_at": "2026-12-24T15:48:30.143196"
+    },
+    {
+      "english": "Keep going, and you’ll reach it.",
+      "italian": "Continua pure, e ci arrivi.",
+      "transliteration": "Continua pure, e ci arrivi.",
+      "category": "Directions",
+      "generated_at": "2026-12-24T15:48:30.143211"
+    },
+    {
+      "english": "At the traffic light, go left.",
+      "italian": "Al semaforo, gira a sinistra.",
+      "transliteration": "Al semaforo, gira a sinistra.",
+      "category": "Directions",
+      "generated_at": "2026-12-24T15:48:30.143212"
     }
   ],
-  "last_updated": "2026-12-24T06:27:41.686925"
+  "last_updated": "2026-12-24T15:48:30.143214"
 }
