@@ -21310,7 +21310,28 @@
       "transliteration": "Al semaforo, gira a sinistra.",
       "category": "Directions",
       "generated_at": "2026-12-24T15:48:30.143212"
+    },
+    {
+      "english": "I stop, then I listen to myself.",
+      "italian": "Mi fermo, poi ascolto me stesso.",
+      "transliteration": "Mi FER-mo, poi as-col-to me stes-so",
+      "category": "Growth",
+      "generated_at": "2026-12-24T21:24:43.639118"
+    },
+    {
+      "english": "Today, I correct one thing without stress.",
+      "italian": "Oggi sistemo una cosa, senza stress.",
+      "transliteration": "OG-gi SI-stè-mo u-na co-sa, sen-za stress",
+      "category": "Growth",
+      "generated_at": "2026-12-24T21:24:43.639130"
+    },
+    {
+      "english": "I practice, even when I feel awkward.",
+      "italian": "Pratico, anche se mi sento in imbarazzo.",
+      "transliteration": "Pra-ti-co, an-che se mi SEN-to in im-bar-Az-zo",
+      "category": "Growth",
+      "generated_at": "2026-12-24T21:24:43.639132"
     }
   ],
-  "last_updated": "2026-12-24T15:48:30.143214"
+  "last_updated": "2026-12-24T21:24:43.639134"
 }
