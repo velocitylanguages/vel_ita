@@ -21352,7 +21352,28 @@
       "transliteration": "Sta pio-vi-g-gri-na adesso, pren-di l’om-brel-lo",
       "category": "Weather",
       "generated_at": "2026-12-25T06:33:40.145793"
+    },
+    {
+      "english": "Could I get a menu, please?",
+      "italian": "Mi dai il menu, per favore?",
+      "transliteration": "Mi dai il menu, per favore?",
+      "category": "Food",
+      "generated_at": "2026-12-25T15:52:24.019599"
+    },
+    {
+      "english": "What’s the house specialty today?",
+      "italian": "Qual è il piatto del giorno?",
+      "transliteration": "Qual è il piatto del giorno?",
+      "category": "Food",
+      "generated_at": "2026-12-25T15:52:24.019615"
+    },
+    {
+      "english": "I’m vegetarian, what do you recommend?",
+      "italian": "Io sono vegetariano, cosa mi consigli?",
+      "transliteration": "Io sono vegetariano, cosa mi consigli?",
+      "category": "Food",
+      "generated_at": "2026-12-25T15:52:24.019617"
     }
   ],
-  "last_updated": "2026-12-25T06:33:40.145795"
+  "last_updated": "2026-12-25T15:52:24.019619"
 }
