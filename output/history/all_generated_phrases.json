@@ -21373,7 +21373,28 @@
       "transliteration": "Io sono vegetariano, cosa mi consigli?",
       "category": "Food",
       "generated_at": "2026-12-25T15:52:24.019617"
+    },
+    {
+      "english": "I’ll try again, even if I’m scared.",
+      "italian": "Provo di nuovo, anche se ho paura.",
+      "transliteration": "Provo di nuovo, anke se ho pau-ra.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-25T21:26:16.575416"
+    },
+    {
+      "english": "Today hurts, but I don’t stop.",
+      "italian": "Oggi fa male, ma non mi fermo.",
+      "transliteration": "Oggi fa ma-le, ma non mi fer-mo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-25T21:26:16.575431"
+    },
+    {
+      "english": "I pause, then I continue.",
+      "italian": "Mi fermo un attimo, poi continuo.",
+      "transliteration": "Mi fer-mo un atti-mo, poi con-ti-nuo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-25T21:26:16.575432"
     }
   ],
-  "last_updated": "2026-12-25T15:52:24.019619"
+  "last_updated": "2026-12-25T21:26:16.575433"
 }
