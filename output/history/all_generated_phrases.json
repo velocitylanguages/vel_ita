@@ -21331,7 +21331,28 @@
       "transliteration": "Pra-ti-co, an-che se mi SEN-to in im-bar-Az-zo",
       "category": "Growth",
       "generated_at": "2026-12-24T21:24:43.639132"
+    },
+    {
+      "english": "The clouds are moving fast, get ready.",
+      "italian": "Le nuvole si muovono in fretta, preparati.",
+      "transliteration": "Le nuvo-le si muo-vo-no in fret-ta, pre-pa-ra-ti",
+      "category": "Weather",
+      "generated_at": "2026-12-25T06:33:40.145776"
+    },
+    {
+      "english": "The air feels chilly today, brr.",
+      "italian": "Oggi l’aria è freddina, brr.",
+      "transliteration": "Og-gi l’a-ri-a è fre-ddi-na, brr",
+      "category": "Weather",
+      "generated_at": "2026-12-25T06:33:40.145791"
+    },
+    {
+      "english": "It’s drizzling right now, take your umbrella.",
+      "italian": "Sta pioviggina adesso, prendi l’ombrello.",
+      "transliteration": "Sta pio-vi-g-gri-na adesso, pren-di l’om-brel-lo",
+      "category": "Weather",
+      "generated_at": "2026-12-25T06:33:40.145793"
     }
   ],
-  "last_updated": "2026-12-24T21:24:43.639134"
+  "last_updated": "2026-12-25T06:33:40.145795"
 }
