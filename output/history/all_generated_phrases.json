@@ -21415,7 +21415,28 @@
       "transliteration": "Ciao, hai passato una bella giornata?",
       "category": "Greetings",
       "generated_at": "2026-12-26T06:18:37.263384"
+    },
+    {
+      "english": "Grazie per esserci, davvero.",
+      "italian": "Grazie per esserci, davvero.",
+      "transliteration": "Gra-tsie per es-sèr-ci, dav-vero",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T15:01:22.879994"
+    },
+    {
+      "english": "Ti ringrazio, mi hai fatto bene.",
+      "italian": "Ti ringrazio, mi hai fatto bene.",
+      "transliteration": "Ti rin-gra-zio, mi hai fatto be-ne",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T15:01:22.880011"
+    },
+    {
+      "english": "Grazie di cuore per oggi.",
+      "italian": "Grazie di cuore per oggi.",
+      "transliteration": "Gra-tsie di cuo-re per og-gi",
+      "category": "Gratitude",
+      "generated_at": "2026-12-26T15:01:22.880012"
     }
   ],
-  "last_updated": "2026-12-26T06:18:37.263386"
+  "last_updated": "2026-12-26T15:01:22.880014"
 }
