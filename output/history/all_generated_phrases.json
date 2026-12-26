@@ -21394,7 +21394,28 @@
       "transliteration": "Mi fer-mo un atti-mo, poi con-ti-nuo.",
       "category": "Perseverance",
       "generated_at": "2026-12-25T21:26:16.575432"
+    },
+    {
+      "english": "Hi, good to see you again.",
+      "italian": "Ciao, che bello rivederti!",
+      "transliteration": "Ciao, che bello rivederti!",
+      "category": "Greetings",
+      "generated_at": "2026-12-26T06:18:37.263369"
+    },
+    {
+      "english": "Hey, how have you been lately?",
+      "italian": "Ehi, come va ultimamente?",
+      "transliteration": "Ehi, come va ultimamente?",
+      "category": "Greetings",
+      "generated_at": "2026-12-26T06:18:37.263383"
+    },
+    {
+      "english": "Hi there, did you have a good day?",
+      "italian": "Ciao, hai passato una bella giornata?",
+      "transliteration": "Ciao, hai passato una bella giornata?",
+      "category": "Greetings",
+      "generated_at": "2026-12-26T06:18:37.263384"
     }
   ],
-  "last_updated": "2026-12-25T21:26:16.575433"
+  "last_updated": "2026-12-26T06:18:37.263386"
 }
