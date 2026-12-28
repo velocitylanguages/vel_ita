@@ -21541,7 +21541,28 @@
       "transliteration": "Re-spi-ra, poi pen-sa al-la pros-si-ma co-sa.",
       "category": "Strength",
       "generated_at": "2026-12-28T07:01:54.121929"
+    },
+    {
+      "english": "You go first, tranquillo.",
+      "italian": "Vai tu prima, tranquillo.",
+      "transliteration": "Vai tu prima, tran-qui-llo",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T19:17:27.779290"
+    },
+    {
+      "english": "No problem, prendi pure tempo.",
+      "italian": "Nessun problema, prenditi il tuo tempo.",
+      "transliteration": "Nes-sun pro-ble-ma, pren-di-ti il tuo tem-po",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T19:17:27.779303"
+    },
+    {
+      "english": "Here, take it, I insist.",
+      "italian": "Tieni, prendilo, insisto.",
+      "transliteration": "Tie-ni, pren-di-lo, in-si-sto",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T19:17:27.779305"
     }
   ],
-  "last_updated": "2026-12-28T07:01:54.121930"
+  "last_updated": "2026-12-28T19:17:27.779307"
 }
