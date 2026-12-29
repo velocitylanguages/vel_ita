@@ -21583,7 +21583,28 @@
       "transliteration": "Mi preokku-pa il domani.",
       "category": "Emotions",
       "generated_at": "2026-12-29T00:43:54.513994"
+    },
+    {
+      "english": "Let it be, keep hoping a bit.",
+      "italian": "Va bene così, continua a sperare.",
+      "transliteration": "Va bene cosi, continua a sperare.",
+      "category": "Hope",
+      "generated_at": "2026-12-29T07:28:08.240178"
+    },
+    {
+      "english": "I’ll try again, senza ansia.",
+      "italian": "Riprovo, senza farmi prendere dall’ansia.",
+      "transliteration": "Riprovo, senza farmi prendere dall'ansia.",
+      "category": "Hope",
+      "generated_at": "2026-12-29T07:28:08.240190"
+    },
+    {
+      "english": "Breathe, and let hope come back.",
+      "italian": "Respira, e lascia tornare la speranza.",
+      "transliteration": "Respiro, e lascia tornare la speranza.",
+      "category": "Hope",
+      "generated_at": "2026-12-29T07:28:08.240191"
     }
   ],
-  "last_updated": "2026-12-29T00:43:54.513996"
+  "last_updated": "2026-12-29T07:28:08.240193"
 }
