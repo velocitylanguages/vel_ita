@@ -21562,7 +21562,28 @@
       "transliteration": "Tie-ni, pren-di-lo, in-si-sto",
       "category": "Kindness",
       "generated_at": "2026-12-28T19:17:27.779305"
+    },
+    {
+      "english": "I’m a bit nervous, but I’m okay.",
+      "italian": "Sono un po' in ansia, ma va bene.",
+      "transliteration": "Sò-no un pò in ansia, ma va bene.",
+      "category": "Emotions",
+      "generated_at": "2026-12-29T00:43:54.513979"
+    },
+    {
+      "english": "I’m relieved it’s over, finally.",
+      "italian": "Che sollievo, è finita.",
+      "transliteration": "Ke sollievo, è finita.",
+      "category": "Emotions",
+      "generated_at": "2026-12-29T00:43:54.513992"
+    },
+    {
+      "english": "I’m worried about tomorrow.",
+      "italian": "Mi preoccupa il domani.",
+      "transliteration": "Mi preokku-pa il domani.",
+      "category": "Emotions",
+      "generated_at": "2026-12-29T00:43:54.513994"
     }
   ],
-  "last_updated": "2026-12-28T19:17:27.779307"
+  "last_updated": "2026-12-29T00:43:54.513996"
 }
