@@ -21604,7 +21604,28 @@
       "transliteration": "Respiro, e lascia tornare la speranza.",
       "category": "Hope",
       "generated_at": "2026-12-29T07:28:08.240191"
+    },
+    {
+      "english": "Okay, I let it go.",
+      "italian": "Va bene, lascio perdere.",
+      "transliteration": "Va bene, lascio perdere.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T16:40:33.770326"
+    },
+    {
+      "english": "I forgive, and I move on.",
+      "italian": "Perdono, e vado avanti.",
+      "transliteration": "Perdono, e vado avanti.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T16:40:33.770345"
+    },
+    {
+      "english": "I choose quiet, not resentment.",
+      "italian": "Scelgo la calma, non il rancore.",
+      "transliteration": "Sceglio la calma, non il rancore.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-29T16:40:33.770350"
     }
   ],
-  "last_updated": "2026-12-29T07:28:08.240193"
+  "last_updated": "2026-12-29T16:40:33.770353"
 }
