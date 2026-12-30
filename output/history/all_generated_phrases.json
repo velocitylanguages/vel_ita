@@ -21688,7 +21688,28 @@
       "transliteration": "So-no pron-to, an-che con i dub-bi.",
       "category": "Confidence",
       "generated_at": "2026-12-30T16:22:18.247765"
+    },
+    {
+      "english": "I have a headache, it won’t go away.",
+      "italian": "Ho mal di testa, non passa.",
+      "transliteration": "O mal di testa, non passa.",
+      "category": "Health",
+      "generated_at": "2026-12-30T22:18:38.599296"
+    },
+    {
+      "english": "I feel nauseous, I might vomit.",
+      "italian": "Mi viene da vomitare.",
+      "transliteration": "Mi viene da vomitare.",
+      "category": "Health",
+      "generated_at": "2026-12-30T22:18:38.599311"
+    },
+    {
+      "english": "I think I have a fever.",
+      "italian": "Secondo me ho la febbre.",
+      "transliteration": "Secondo me ho la febbre.",
+      "category": "Health",
+      "generated_at": "2026-12-30T22:18:38.599313"
     }
   ],
-  "last_updated": "2026-12-30T16:22:18.247768"
+  "last_updated": "2026-12-30T22:18:38.599315"
 }
