@@ -21667,7 +21667,28 @@
       "transliteration": "Mi piàce un sàcco come prònunci.",
       "category": "Compliments",
       "generated_at": "2026-12-30T06:54:45.662294"
+    },
+    {
+      "english": "I’ve got this, I’ll keep going.",
+      "italian": "Ce la faccio, vado avanti.",
+      "transliteration": "Ce-la-fa-cho, va-do a-van-ti.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T16:22:18.247744"
+    },
+    {
+      "english": "I can do it, no stress.",
+      "italian": "Ci riesco, tranquillo.",
+      "transliteration": "Ci-rie-sco, tran-quil-lo.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T16:22:18.247762"
+    },
+    {
+      "english": "I’m ready, anche se ho dubbi.",
+      "italian": "Sono pronto, anche con i dubbi.",
+      "transliteration": "So-no pron-to, an-che con i dub-bi.",
+      "category": "Confidence",
+      "generated_at": "2026-12-30T16:22:18.247765"
     }
   ],
-  "last_updated": "2026-12-30T06:54:45.662295"
+  "last_updated": "2026-12-30T16:22:18.247768"
 }
