@@ -21730,7 +21730,28 @@
       "transliteration": "Se sba-gli, ri-co-min-cia, sen-za dram-mi.",
       "category": "Success",
       "generated_at": "2026-12-31T06:56:31.601194"
+    },
+    {
+      "english": "What time does it start?",
+      "italian": "A che ora inizia?",
+      "transliteration": "Aa keh oo-rah in-EE-za?",
+      "category": "Time",
+      "generated_at": "2026-12-31T16:35:18.276702"
+    },
+    {
+      "english": "Is it okay at seven?",
+      "italian": "Va bene alle sette?",
+      "transliteration": "Va beh-neh al-eh SET-te?",
+      "category": "Time",
+      "generated_at": "2026-12-31T16:35:18.276718"
+    },
+    {
+      "english": "Sorry, I forgot the time.",
+      "italian": "Scusa, ho dimenticato l’ora.",
+      "transliteration": "SKOO-za, oh di-men-ti-KAH-toh L-O-ra",
+      "category": "Time",
+      "generated_at": "2026-12-31T16:35:18.276719"
     }
   ],
-  "last_updated": "2026-12-31T06:56:31.601196"
+  "last_updated": "2026-12-31T16:35:18.276721"
 }
