@@ -21709,7 +21709,28 @@
       "transliteration": "Secondo me ho la febbre.",
       "category": "Health",
       "generated_at": "2026-12-30T22:18:38.599313"
+    },
+    {
+      "english": "Okay, non farmi impazzire, va bene.",
+      "italian": "Va bene così, non farti venire ansia.",
+      "transliteration": "Va bene cosi, non farti venire an-zia.",
+      "category": "Success",
+      "generated_at": "2026-12-31T06:56:31.601179"
+    },
+    {
+      "english": "Pause, then pick the easiest next thing.",
+      "italian": "Fermati un attimo, poi fai la cosa più facile.",
+      "transliteration": "Fer-mati un at-ti-mo, poi fai la co-sa piu fa-ci-le.",
+      "category": "Success",
+      "generated_at": "2026-12-31T06:56:31.601193"
+    },
+    {
+      "english": "You can start again, no problem.",
+      "italian": "Se sbagli, ricomincia, senza drammi.",
+      "transliteration": "Se sba-gli, ri-co-min-cia, sen-za dram-mi.",
+      "category": "Success",
+      "generated_at": "2026-12-31T06:56:31.601194"
     }
   ],
-  "last_updated": "2026-12-30T22:18:38.599315"
+  "last_updated": "2026-12-31T06:56:31.601196"
 }
