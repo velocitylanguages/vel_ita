@@ -21793,7 +21793,28 @@
       "transliteration": "Skuza, è sta-to un ma-lin-te-so",
       "category": "Apologizing",
       "generated_at": "2027-01-01T07:19:39.258047"
+    },
+    {
+      "english": "We’re ready to order, please.",
+      "italian": "Siamo pronti per ordinare, per favore.",
+      "transliteration": "Siàmo pronti per ordinare, per favore.",
+      "category": "Restaurant",
+      "generated_at": "2027-01-01T16:51:04.564853"
+    },
+    {
+      "english": "Can I get a glass of water?",
+      "italian": "Posso avere un bicchiere d’acqua?",
+      "transliteration": "Posso avere un bicchiere d’akua?",
+      "category": "Restaurant",
+      "generated_at": "2027-01-01T16:51:04.564865"
+    },
+    {
+      "english": "No problem, take your time.",
+      "italian": "Tranquillo, ci pensi con calma.",
+      "transliteration": "Tranquillo, ci pensi con calma.",
+      "category": "Restaurant",
+      "generated_at": "2027-01-01T16:51:04.564867"
     }
   ],
-  "last_updated": "2027-01-01T07:19:39.258054"
+  "last_updated": "2027-01-01T16:51:04.564869"
 }
