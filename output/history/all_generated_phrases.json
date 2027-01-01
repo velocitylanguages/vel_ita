@@ -21772,7 +21772,28 @@
       "transliteration": "Le pic-CO-le vit-TOR-ie con-ta-no, e si SEN-te.",
       "category": "Joy",
       "generated_at": "2026-12-31T22:02:57.865286"
+    },
+    {
+      "english": "Sorry, I didn’t mean that.",
+      "italian": "Scusa, non volevo dire quello.",
+      "transliteration": "Skuza, non vol-e-vo di-re quel-lo",
+      "category": "Apologizing",
+      "generated_at": "2027-01-01T07:19:39.258032"
+    },
+    {
+      "english": "I’m sorry about the inconvenience.",
+      "italian": "Mi dispiace per il disagio.",
+      "transliteration": "Mi dis-pi-a-che per il di-sa-gio",
+      "category": "Apologizing",
+      "generated_at": "2027-01-01T07:19:39.258045"
+    },
+    {
+      "english": "Sorry, that was my misunderstanding.",
+      "italian": "Scusa, è stato un malinteso.",
+      "transliteration": "Skuza, è sta-to un ma-lin-te-so",
+      "category": "Apologizing",
+      "generated_at": "2027-01-01T07:19:39.258047"
     }
   ],
-  "last_updated": "2026-12-31T22:02:57.865288"
+  "last_updated": "2027-01-01T07:19:39.258054"
 }
